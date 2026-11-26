@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- WordPress 5.6 or newer
+- WordPress 5.6 or newer (marked compatible up to 7.2)
 - PHP 7.4 or newer
 - An API key from Google Gemini, OpenRouter, Groq, OpenAI, or any OpenAI-compatible provider
 - Yoast SEO or Rank Math, so the saved meta shows on your pages
