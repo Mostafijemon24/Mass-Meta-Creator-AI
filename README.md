@@ -268,7 +268,7 @@ Tags go to whichever plugin is active (both, if both are). With neither active, 
 
 ## ✅ Tested before release
 
-Version 1.1.0 was checked before it was published:
+Each version is checked before it is published:
 
 | Check | Result |
 | --- | --- |
@@ -411,6 +411,8 @@ No. Your key, model and homepage context are kept, and a saved Gemini key shows 
 </details>
 
 ## 📜 Changelog
+
+**1.1.1** — Stricter URL cleaning, `License URI` header, new WordPress.org banner.
 
 **1.1.0** — Complete interface redesign (Dashboard, Single page, Bulk upload, API Setup, Brand context, Help, guided tour) · OpenRouter, Groq and any OpenAI-compatible provider · working OpenAI support · single-page generator with search preview · CSV columns honoured in bulk runs · administrator-only AJAX and verified TLS.
 

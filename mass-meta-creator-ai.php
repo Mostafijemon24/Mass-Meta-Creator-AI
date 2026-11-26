@@ -2,10 +2,11 @@
 /**
  * Plugin Name: Mass Meta Creator AI
  * Description: Write SEO titles, meta descriptions and focus keywords for your pages with AI, one page at a time or in bulk from a CSV. Saves to Yoast SEO and Rank Math.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Author: Mostafij Emon
  * Author URI: https://mostafijemon.com/
  * License: GPLv2 or later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: mass-meta-creator-ai
  * Requires at least: 5.6
  * Requires PHP: 7.4
@@ -15,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'MASS_META_CREATOR_AI_VERSION', '1.1.0' );
+define( 'MASS_META_CREATOR_AI_VERSION', '1.1.1' );
 
 require_once plugin_dir_path( __FILE__ ) . 'includes/class-mass-meta-creator-ai-client.php';
 
@@ -323,8 +324,7 @@ class Mass_Meta_Creator_Core {
 		}
 		if ( 'custom' === $settings['provider'] ) {
 			// phpcs:ignore WordPress.Security.NonceVerification.Missing -- Verified in guard().
-			$raw                    = isset( $_POST['base_url'] ) ? trim( (string) wp_unslash( $_POST['base_url'] ) ) : '';
-			$settings['custom_url'] = untrailingslashit( esc_url_raw( $raw, [ 'http', 'https' ] ) );
+			$settings['custom_url'] = isset( $_POST['base_url'] ) ? untrailingslashit( esc_url_raw( trim( sanitize_text_field( wp_unslash( $_POST['base_url'] ) ) ), [ 'http', 'https' ] ) ) : '';
 			if ( '' === $settings['custom_url'] ) {
 				$this->fail( new WP_Error( 'no_base_url', 'Enter the API base URL first. It should start with https://' ) );
 			}
@@ -362,7 +362,7 @@ class Mass_Meta_Creator_Core {
 		$this->guard();
 
 		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- Verified in guard().
-		$url  = isset( $_POST['page_url'] ) ? esc_url_raw( trim( (string) wp_unslash( $_POST['page_url'] ) ) ) : '';
+		$url  = isset( $_POST['page_url'] ) ? esc_url_raw( trim( sanitize_text_field( wp_unslash( $_POST['page_url'] ) ) ) ) : '';
 		$post = $this->find_post( $url );
 		if ( is_wp_error( $post ) ) {
 			$this->fail( $post );
@@ -393,7 +393,7 @@ class Mass_Meta_Creator_Core {
 		$this->guard();
 
 		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- Verified in guard().
-		$url  = isset( $_POST['page_url'] ) ? esc_url_raw( trim( (string) wp_unslash( $_POST['page_url'] ) ) ) : '';
+		$url  = isset( $_POST['page_url'] ) ? esc_url_raw( trim( sanitize_text_field( wp_unslash( $_POST['page_url'] ) ) ) ) : '';
 		$post = $this->find_post( $url );
 		if ( is_wp_error( $post ) ) {
 			$this->fail( $post );
@@ -434,7 +434,7 @@ class Mass_Meta_Creator_Core {
 
 		$image = 'none';
 		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- Verified in guard().
-		$img = isset( $_POST['img_url'] ) ? esc_url_raw( trim( (string) wp_unslash( $_POST['img_url'] ) ), [ 'http', 'https' ] ) : '';
+		$img = isset( $_POST['img_url'] ) ? esc_url_raw( trim( sanitize_text_field( wp_unslash( $_POST['img_url'] ) ) ), [ 'http', 'https' ] ) : '';
 		if ( '' !== $img ) {
 			require_once ABSPATH . 'wp-admin/includes/media.php';
 			require_once ABSPATH . 'wp-admin/includes/file.php';
