@@ -4,7 +4,7 @@ Tags: seo, ai, gemini, openrouter, meta tags
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Donate link: https://mostafijemon.com/
@@ -96,6 +96,11 @@ Yes, but only in your own WordPress database (`wp_options` table). It is never s
 
 == Changelog ==
 
+= 1.1.1 =
+* Stricter cleaning of URLs sent from the admin screen.
+* Added the License URI plugin header.
+* New banner and icon on the plugin page.
+
 = 1.1.0 =
 * Redesigned interface: Dashboard, Single page, Bulk upload, API Setup, Brand context and Help, with a guided tour.
 * Added OpenRouter, Groq and any OpenAI-compatible provider. OpenAI now works.
@@ -108,6 +113,9 @@ Yes, but only in your own WordPress database (`wp_options` table). It is never s
 * Initial release with Google Gemini bulk meta generation.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+Small maintenance release. Safe to update.
 
 = 1.1.0 =
 New interface and more AI providers. Your key, model and context are kept.

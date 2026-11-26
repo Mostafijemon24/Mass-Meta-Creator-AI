@@ -1,5 +1,12 @@
 # Mass Meta Creator AI - Changelog
 
+## Version 1.1.1 - November 26, 2026
+
+### Improved
+- Stricter cleaning of the page URL, image URL and custom base URL sent from the admin screen
+- Added the `License URI` plugin header
+- New WordPress.org banner and icon that match the Meta Creator logo
+
 ## Version 1.1.0 - November 26, 2026
 
 ### Redesigned
