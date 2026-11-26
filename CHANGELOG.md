@@ -29,6 +29,10 @@
 - TLS certificates are verified on provider calls
 - The Gemini key is sent in a header instead of the URL
 
+### Compatibility
+- Marked for WordPress 7.2. The plugin uses no jQuery, REST API, block editor components, Abilities API or Interactivity API code, so the 7.2 changes in those areas do not apply
+- The admin-menu icon style is now added with `wp_add_inline_style` instead of printed in the page head
+
 ### Removed
 - Separate "Check API Status" and "Check Model" buttons (replaced by **Test and save**)
 - The in-admin Documentation submenu and markdown viewer (Help now links to the GitHub documentation)

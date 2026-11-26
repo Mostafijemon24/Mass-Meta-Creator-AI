@@ -10,7 +10,7 @@ Saves straight into **Yoast SEO** and **Rank Math**. Bring your own key. Free AI
 
 [![Latest release](https://img.shields.io/github/v/release/Mostafijemon24/Mass-Meta-Creator-AI?color=0b63f6&label=release)](https://github.com/Mostafijemon24/Mass-Meta-Creator-AI/releases/latest)
 [![License: GPL v2+](https://img.shields.io/badge/license-GPL%20v2%2B-0b63f6.svg)](LICENSE)
-![WordPress 5.6+](https://img.shields.io/badge/WordPress-5.6%2B-21759b.svg)
+![WordPress 5.6 – 7.2](https://img.shields.io/badge/WordPress-5.6%20%E2%80%93%207.2-21759b.svg)
 ![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg)
 ![No build step](https://img.shields.io/badge/build%20step-none-0f8a6a.svg)
 ![No jQuery](https://img.shields.io/badge/jQuery-not%20needed-0f8a6a.svg)
@@ -98,7 +98,7 @@ The model lists are a starting point. For OpenRouter and Groq, choose **Other �
 
 That's it. Move on to **Bulk upload** once one page looks right.
 
-> **Requirements:** WordPress 5.6+, PHP 7.4+, an API key from one of the providers above, and Yoast SEO or Rank Math so the saved tags show on your pages. The plugin edits existing published pages, posts and products — it does not create content.
+> **Requirements:** WordPress 5.6 to 7.2, PHP 7.4+, an API key from one of the providers above, and Yoast SEO or Rank Math so the saved tags show on your pages. The plugin edits existing published pages, posts and products — it does not create content.
 
 <details>
 <summary><b>Manual install (Git or FTP)</b></summary>

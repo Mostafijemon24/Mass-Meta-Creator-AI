@@ -2,7 +2,7 @@
 Contributors: mostafijemon
 Tags: seo, ai, gemini, openrouter, meta tags
 Requires at least: 5.6
-Tested up to: 6.9
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.1.0
 License: GPLv2 or later
@@ -79,6 +79,21 @@ The tags are written to the Yoast SEO and Rank Math fields, so you need one of t
 = Does the plugin store my API key? =
 Yes, but only in your own WordPress database (`wp_options` table). It is never shared with us.
 
+== Screenshots ==
+
+1. Dashboard - setup status, quick actions and recently updated pages.
+2. Dashboard on a new install - the 3-step setup checklist.
+3. API Setup - choose a provider, paste a key, pick a model, Test and save.
+4. API Setup - OpenRouter connected with a typed model ID.
+5. API Setup - Other API with a custom base URL.
+6. Brand context - describe your business for on-brand tags.
+7. Single page - review, edit and preview before saving.
+8. Bulk upload - choose a CSV file.
+9. Bulk upload - review the pages before updating.
+10. Bulk upload - per-row results after a run.
+11. Help - quick fixes and common questions.
+12. Guided tour - a step-by-step walkthrough on first visit.
+
 == Changelog ==
 
 = 1.1.0 =
@@ -87,6 +102,7 @@ Yes, but only in your own WordPress database (`wp_options` table). It is never s
 * Single page generator with a search preview.
 * Bulk upload uses the title, description, keyword and image columns from your CSV.
 * All actions now require administrator permission.
+* Compatibility: marked for WordPress 7.2. The plugin uses no jQuery, REST API, block editor, Abilities API or Interactivity API code.
 
 = 1.0 =
 * Initial release with Google Gemini bulk meta generation.

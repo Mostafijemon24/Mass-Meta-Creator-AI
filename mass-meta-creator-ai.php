@@ -41,7 +41,7 @@ class Mass_Meta_Creator_Core {
 	public function __construct() {
 		add_action( 'admin_menu', [ $this, 'register_menu' ] );
 		add_action( 'admin_enqueue_scripts', [ $this, 'load_assets' ] );
-		add_action( 'admin_head', [ $this, 'menu_icon_css' ] );
+		add_action( 'admin_enqueue_scripts', [ $this, 'menu_icon_css' ] );
 		add_action( 'admin_init', [ $this, 'migrate_legacy_options' ] );
 
 		add_action( 'wp_ajax_mass_meta_creator_test_connection', [ $this, 'ajax_test_connection' ] );
@@ -64,9 +64,15 @@ class Mass_Meta_Creator_Core {
 
 	/**
 	 * The menu icon is a 40px image shown at 20px so it stays sharp on retina screens.
+	 * Runs on every admin screen because the menu is always visible.
 	 */
 	public function menu_icon_css() {
-		echo '<style>#adminmenu .toplevel_page_' . esc_attr( $this->slug ) . ' .wp-menu-image img{width:20px;height:20px;padding:7px 0 0;opacity:1}</style>';
+		wp_register_style( 'mass-meta-creator-menu', false, [], MASS_META_CREATOR_AI_VERSION );
+		wp_enqueue_style( 'mass-meta-creator-menu' );
+		wp_add_inline_style(
+			'mass-meta-creator-menu',
+			'#adminmenu .toplevel_page_' . $this->slug . ' .wp-menu-image img{width:20px;height:20px;padding:7px 0 0;opacity:1}'
+		);
 	}
 
 	public function load_assets( $hook ) {
