@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="Mass Meta Creator AI — AI SEO titles, meta descriptions and focus keywords for WordPress" width="100%">
+  <img src=".github/assets/banner.jpg" alt="Mass Meta Creator AI — AI SEO titles, meta descriptions and focus keywords for WordPress" width="100%">
 </p>
 
 <div align="center">
